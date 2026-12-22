@@ -2,11 +2,9 @@ Software and robotics student. I run a few Snapmaker U1s, design parts for them,
 
 ### Projects
 
-- **[Heatbreak](https://github.com/rowan-au/heatbreak-klipper-dashboard)**: Windows app for monitoring and controlling
+- **Heatbreak** (private for now): Windows app for monitoring and controlling
   Klipper printers through Moonraker. JavaScript, Electron.
 
 ### Mostly using
 
 JavaScript, Python, Klipper, OrcaSlicer, SolidCraft
-
-<a href="https://github.com/rowan-au/heatbreak-klipper-dashboard"><img src="https://raw.githubusercontent.com/rowan-au/heatbreak-klipper-dashboard/main/docs/images/dashboard.png" alt="Heatbreak dashboard with three printers" width="640"></a>
