@@ -1,9 +1,14 @@
-Software and robotics student. I run a few Snapmaker U1s and build the tools I need for them.
+Software and robotics student. I run a few Snapmaker U1s, design parts for them, and write the software I can't find.
 
-**[Heatbreak](https://github.com/rowan-au/heatbreak-klipper-dashboard)**: Windows desktop dashboard for Klipper and
-Moonraker printers. Jobs, cameras, filament, sensors and calibration values for every printer in one window.
+### Projects
 
-[![Heatbreak dashboard](https://raw.githubusercontent.com/rowan-au/heatbreak-klipper-dashboard/main/docs/images/dashboard.png)](https://github.com/rowan-au/heatbreak-klipper-dashboard)
+- **[Heatbreak](https://github.com/rowan-au/heatbreak-klipper-dashboard)**: Windows app for monitoring and controlling
+  Klipper printers through Moonraker. JavaScript, Electron.
+- **Robot vision** (group project, private): an e-puck robot in Webots that finds its way through a mapped arena and
+  recognises objects with its camera. Python.
 
-**Robot vision** (group project, private): an e-puck robot in Webots that finds its way through a mapped arena and
-recognises objects with its camera. Python.
+### Mostly using
+
+JavaScript, Python, Klipper, OrcaSlicer, SolidCraft
+
+<a href="https://github.com/rowan-au/heatbreak-klipper-dashboard"><img src="https://raw.githubusercontent.com/rowan-au/heatbreak-klipper-dashboard/main/docs/images/dashboard.png" alt="Heatbreak dashboard with three printers" width="640"></a>
