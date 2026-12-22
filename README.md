@@ -4,8 +4,6 @@ Software and robotics student. I run a few Snapmaker U1s, design parts for them,
 
 - **[Heatbreak](https://github.com/rowan-au/heatbreak-klipper-dashboard)**: Windows app for monitoring and controlling
   Klipper printers through Moonraker. JavaScript, Electron.
-- **Robot vision** (group project, private): an e-puck robot in Webots that finds its way through a mapped arena and
-  recognises objects with its camera. Python.
 
 ### Mostly using
 
